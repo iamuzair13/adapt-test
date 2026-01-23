@@ -89,6 +89,16 @@ export default function AdaptTestLayout({
             >
               Settings
             </Link>
+            <Link
+              href="/dashboard/practice/adapt-test/pricing"
+              className={`block px-4 py-2 text-[18px] leading-6 border-b border-white/20 ${
+                isSectionActive("/dashboard/practice/adapt-test/pricing")
+                  ? "bg-[#3B82F6]"
+                  : "hover:bg-white/10"
+              }`}
+            >
+              Pricing
+            </Link>
           </nav>
 
           <div className="mt-auto border-t border-black/20 bg-white text-black">
