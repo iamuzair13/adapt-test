@@ -1,0 +1,5 @@
+Subject,Book,Topic,Question,Choice1,Choice2,Choice3,Choice4,Choice5,Choice6,Choice7,Choice8,Choice9,Choice10,Correct,Explanation
+Meteorology,Oxford,Clouds,Which type of cloud is associated with thunderstorms?,Cumulonimbus,Stratus,Cirrus,Nimbostratus,,,,,,,1,"Cumulonimbus clouds are large, towering clouds associated with thunderstorms."
+Air Regulations,Oxford,Licensing,What is the minimum age for a CPL issue in India?,18,21,23,25,,,,,,,2,"The minimum age for CPL issue in India is 18 years."
+Technical General,Oxford,Engines,Which engine part converts reciprocating motion into rotary motion?,Crankshaft,Piston,Valve,Camshaft,,,,,,,1,"The crankshaft converts the up-and-down motion of the piston into rotary motion."
+Principles of Flight,Oxford,Lift,What increases the lift produced by a wing?,Increasing angle of attack,Decreasing airspeed,Reducing wing area,Lowering altitude,,,,,,,1,"Increasing the angle of attack increases lift up to the critical angle."
